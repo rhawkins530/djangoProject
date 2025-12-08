@@ -1,0 +1,18 @@
+{% extends "learning_logs/base.html" %}
+
+{% block content %}
+<h2>To-Do List</h2>
+
+<p><a href="{% url 'todo:new_task' %}">Add new task</a></p>
+
+<ul>
+    {% for task in tasks %}
+    <li>
+        {% if task.completed %}<s>{{ task.text }}</s>{% else %}{{ task.text }}{% endif %}
+        (<a href="{% url 'todo:edit_task' task.id %}">Edit</a>)
+    </li>
+    {% empty %}
+    <li>No tasks yet.</li>
+    {% endfor %}
+</ul>
+{% endblock %}

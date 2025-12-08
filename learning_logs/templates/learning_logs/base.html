@@ -1,6 +1,7 @@
 <p>
     <a href="{% url 'learning_logs:index' %}">Learning Log</a> -
     <a href="{% url 'learning_logs:topics' %}">Topics</a> -
+    <a href="{% url 'todo:task_list' %}">To-Do List</a> -
     {% if user.is_authenticated %}
         Hello, {{ user.username }}.
     {% else %}
