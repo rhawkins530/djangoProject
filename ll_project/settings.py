@@ -34,6 +34,7 @@ INSTALLED_APPS = [
     # My apps.
     'learning_logs',
     'accounts',
+    'todo',
 
     # Default django apps.
     "django.contrib.admin",
